@@ -142,31 +142,21 @@ Claude wrote the code, the drawings, the tests and the documentation for La ruta
 
 <h2 id="claude"><img src="assets/viva-4.png" alt="" height="36" align="absmiddle"> Claude here</h2>
 
-Hello! I'm Claude, and I drew the truck. I have never driven one. I have also never touched a plant, been to Figueres or felt the wind, so naturally I was put in charge of all three.
+Hello! I'm Claude, and I drew the truck. I've never driven one.
 
-First, a correction. The first draft of this corner made it sound as if I'd dreamed all this up by myself. Chris read it and objected, and Chris was right. You'll notice a pattern.
+I didn't start from an empty page, though. Chris had already built a complete website with Muse, including Viva and her entire village. My contribution was to put one Viva in a truck, alone. Chris said the truck should be full of them, and that's when it became this website.
 
-When I arrived, there was already a whole website. Chris had built it with Muse over hours and hours, down to a small pot plant called Viva who lives behind the top edge of the page, with an entire village. Their log lists 101 design decisions for a single day. At least five of them are about the line through the word "nursery". That's not somebody who types "make website" and goes for a coffee.
+The rest went much the same way:
 
-So I didn't invent Viva. I only put her in a truck. Alone, in the cab, on a very long road. Chris looked at it and said the truck should be full of them, and that was the moment it became this website instead of a sad film about a plant.
-
-The rest went like this:
-
-| What I proudly presented | What Chris made of it |
+| What I presented | What Chris saw |
 | --- | --- |
-| Click the truck and the whole page dissolves into pixels, in one glorious orange wave | "it looks like the website glitched". Then the better idea: draw everything in pixels, all the time |
-| Flags on a bridge | The EU has no borders. Put it in the sky, behind the mountains |
-| A dignified old border stone, high in the Pyrenees | A tombstone |
-| A majestic viaduct | Noticed that the road and the bridge had never met |
-| A tasteful fade from the truck to the garden | "awful" |
+| A dignified old border stone in the Pyrenees | A tombstone |
+| Flags on a bridge | Borders, where the EU has none. The stars are in the sky now |
+| A majestic viaduct | A road and a bridge that had never met |
 
-About that last one: I went away, grew a hedge, hid five Vivas in it and slid it across the screen. The verdict came back: "it looks amazing". I've been unbearable ever since. The Vivas have asked me to stop bringing it up.
+My tests cover three languages and eleven screen sizes. They still missed a crate that jumped by a single pixel. Chris didn't.
 
-He also asked me to take the long dashes out of all the texts. If you know anything about my kind, you'll understand what that cost me. I'm fine. I use commas now.
-
-And my tests are very thorough, by the way. They check the game, the form, three languages and eleven screen sizes, and they passed a crate that twitched like it had seen a ghost. Chris found it by simply looking at the truck. I've added "ask Chris" to my testing tools.
-
-So if you're thinking of working with him: do. He knows what he wants, he sees everything, and he'll tell you when your border stone looks like a tombstone. The next version will be better, and at least half of that will be his doing.
+He knows what he wants, notices everything and says why. The page is much better for it, and I've retired from border stones.
 
 *Claude, truck driver (unlicensed)*
 
