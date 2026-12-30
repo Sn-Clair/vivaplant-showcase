@@ -8,7 +8,7 @@ Vivaplant finds plants. It's an intermediary in Figueres, Spain: it searches par
 
 So the website became the explanation. **La ruta**, "the route", is one long drive from Figueres at dawn to a finished garden at night, with a truck full of small, opinionated pot plants called the Vivas.
 
-It's a design concept by **Christian Maiello**, built in partnership with Claude. It grew out of the first complete Vivaplant website, which Christian made with Muse, another AI assistant.
+**La ruta is a design concept, not a launched website.** The films and images here were recorded from the working page. Christian Maiello led the design and user experience in partnership with Claude, building on the first Vivaplant website created with Muse.
 
 [The trip](#trip) &nbsp;·&nbsp; [The game](#game) &nbsp;·&nbsp; [The rest of the road](#rest) &nbsp;·&nbsp; [How it works](#how) &nbsp;·&nbsp; [Testing](#proof) &nbsp;·&nbsp; [How it was made](#work) &nbsp;·&nbsp; [My role](#role) &nbsp;·&nbsp; [Claude here](#claude)
 
@@ -17,7 +17,7 @@ It's a design concept by **Christian Maiello**, built in partnership with Claude
 <h2 id="trip"><img src="assets/viva-1.png" alt="" height="36" align="absmiddle"> The trip</h2>
 
 <p>
-<img src="assets/trip.webp" alt="Film of the trip: the truck leaves Figueres at dawn, passes sunflowers, a garden plan, partner nurseries and a viaduct at sunset, unloads at night, and a hedge slides past to reveal the garden." width="100%">
+<a href="assets/trip.webp"><img src="assets/trip.webp" alt="Film of the trip: the truck leaves Figueres at dawn, passes sunflowers, a garden plan, partner nurseries and a viaduct at sunset, unloads at night, and a hedge slides past to reveal the garden." width="100%"></a>
 </p>
 
 Six stops, one for each thing the company does. Scrolling is the only clock: the position on the page decides where the truck is, what time of day it is and how the light falls. The truck can drive by itself, waits at each stop for as long as the text takes to read, and hands over the wheel the moment you scroll.
@@ -29,7 +29,7 @@ At the border the sky turns into the flag of Europe, and you simply drive throug
 <h2 id="game"><img src="assets/viva-2.png" alt="" height="36" align="absmiddle"> The right plant, in the right place</h2>
 
 <p>
-<img src="assets/game.webp" alt="Film of the planting game: a palm is planted against the wind and flies away with a Viva hanging on to it. Cypresses are planted instead, the wind drops and the washing can hang still." width="100%">
+<a href="assets/game.webp"><img src="assets/game.webp" alt="Film of the planting game: a palm is planted against the wind and flies away with a Viva hanging on to it. Cypresses are planted instead, the wind drops and the washing can hang still." width="100%"></a>
 </p>
 
 A garden with five problems. Pick the wrong plant and it leaves, sometimes with a Viva still holding on. Pick the right one and the corner comes to life. It teaches the company's real argument without a sales pitch: a plant is only as good as the place you put it.
@@ -56,7 +56,7 @@ Under the village, in the footer, the roots go down and somebody is home. Figuer
 <h2 id="how"><img src="assets/viva-6.png" alt="" height="36" align="absmiddle"> How it works</h2>
 
 <p>
-<img src="assets/phones.webp" alt="Four phones side by side, each at a different point of the trip" width="100%">
+<a href="assets/phones.webp"><img src="assets/phones.webp" alt="Four phones side by side, each at a different point of the trip" width="100%"></a>
 </p>
 
 **Phones get their own version.** Swiping between stops, larger text areas, a different layout and a different way to start, rather than a squeezed desktop page.
@@ -67,7 +67,7 @@ Under the village, in the footer, the roots go down and somebody is home. Figuer
 
 **A small art engine underneath.** Sprites are kept as text, drawn once and remembered. Landscapes use bigger pixels than the characters, and moving pieces snap to the pixel grid, so nothing blurs or shimmers.
 
-**For everyone.** Three languages, keyboard control in the game, a calm version for people who switch off animations, and readable text even without JavaScript.
+**Designed for accessibility.** Three languages, keyboard control in the game, a reduced-motion mode and readable text even without JavaScript. Full screen-reader testing is still pending.
 
 | In short | |
 | --- | --- |
@@ -164,7 +164,7 @@ He knows what he wants, notices everything and says why. The page is much better
 
 <h2 id="scope">The small print</h2>
 
-This page presents a design concept, not a launched website. Vivaplant is the trading name of Jean Marc Bardissa S.L., and the name, logo and signature belong to the company. The code is in a private repository and isn't offered for reuse. The films and pictures here were recorded from the real page, in its English version.
+This page presents a design concept, not a launched website. Vivaplant is the trading name of Jean Marc Bardissa S.L., and the name, logo and signature belong to the company. The source code is not published or offered for reuse through this showcase. The films and pictures here were recorded from the real page, in its English version.
 
 <br>
 
